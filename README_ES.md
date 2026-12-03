@@ -6,6 +6,10 @@ Generador de reportes de ventas con Python a partir de archivos **CSV exportados
 
 > Esta versión procesa CSV. No abre libros `.xlsx` directamente. Desde Excel, exporta la hoja como CSV UTF-8 antes de ejecutarla.
 
+## Otro proyecto del portafolio
+
+**[CSV Sales Data Cleanup v4.1.1](https://github.com/juanjoserodriguezjara0-star/CSV-Sales-Data-Cleanup-)** — una herramienta conservadora en Python que valida y limpia datos de ventas en CSV, conserva las filas originales y marca los registros que requieren revisión humana. Su suite de pruebas también se ejecuta correctamente en GitHub Actions.
+
 ## Qué demuestra
 
 - Lectura de CSV con UTF-8 BOM y CP1252.
