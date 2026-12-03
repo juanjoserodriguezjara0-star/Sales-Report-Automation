@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporte de ventas</title><style>
+:root{--ink:#172033;--muted:#637083;--line:#e2e8f0;--panel:#f8fafc;--accent:#2457a6}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:var(--ink);font:15px/1.5 Arial,sans-serif}
+main{max-width:1050px;margin:36px auto;padding:0 20px}header{margin-bottom:24px}h1{margin:0 0 5px;font-size:30px}.sub{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:22px 0}
+.card,.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px}.card span{display:block;color:var(--muted);font-size:13px}.card strong{display:block;margin-top:8px;font-size:25px}
+.panel{margin:16px 0}h2{font-size:19px;margin:0 0 14px}table{width:100%;border-collapse:collapse}th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--panel);color:#334155;font-size:13px}td:last-child,th:last-child{text-align:right}
+footer{color:var(--muted);font-size:12px;margin:22px 0}@media(max-width:620px){h1{font-size:24px}th,td{padding:8px 6px;font-size:13px}}
+</style></head><body><main><header><h1>Reporte de ventas</h1><div class="sub">Resumen generado automáticamente desde un archivo CSV</div></header>
+<section class="cards"><article class="card"><span>Ventas confirmadas</span><strong>COP 895000.00</strong></article><article class="card"><span>Pedidos confirmados</span><strong>5</strong></article><article class="card"><span>Unidades vendidas</span><strong>8</strong></article><article class="card"><span>Ticket promedio</span><strong>COP 179000.00</strong></article></section>
+<section class="panel"><h2>Ventas por categoría</h2><table><thead><tr><th>Categoría</th><th>Líneas</th><th>Unidades</th><th>Ventas</th></tr></thead><tbody><tr><td>Periféricos</td><td>3</td><td>4</td><td>COP 472000.00</td></tr><tr><td>Almacenamiento</td><td>1</td><td>1</td><td>COP 315000.00</td></tr><tr><td>Accesorios</td><td>2</td><td>3</td><td>COP 108000.00</td></tr></tbody></table></section>
+<section class="panel"><h2>Ventas por mes</h2><table><thead><tr><th>Mes</th><th>Pedidos</th><th>Unidades</th><th>Ventas</th></tr></thead><tbody><tr><td>2026-10</td><td>2</td><td>4</td><td>COP 293000.00</td></tr><tr><td>2026-11</td><td>3</td><td>4</td><td>COP 602000.00</td></tr></tbody></table></section>
+<section class="panel"><h2>Calidad del archivo</h2><p>Filas leídas: <b>9</b> · Válidas: <b>8</b> · Inválidas: <b>1</b> · Excluidas por estado: <b>2</b></p></section>
+<footer>Generado por Sales Report Automation v1.2.1. Los estados incluidos en ventas son: pagado, completado y entregado.</footer></main></body></html>

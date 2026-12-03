@@ -1,0 +1,11 @@
+Reporte generado correctamente.
+filas_leidas: 9
+filas_validas: 8
+filas_invalidas: 1
+filas_incluidas_en_ventas: 6
+filas_excluidas_por_estado: 2
+pedidos_confirmados: 5
+unidades_vendidas: 8
+ventas_confirmadas: 895000.00
+ticket_promedio: 179000.00
+Directorio de salida: /mnt/data/github_publication/sales-report-automation/examples/output

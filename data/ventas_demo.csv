@@ -1,0 +1,10 @@
+fecha,pedido,cliente,categoria,producto,cantidad,precio_unitario,estado
+2026-10-02,ORD-001,Ana Torres,Accesorios,Mouse inalámbrico,2,45000.00,pagado
+2026-10-02,ORD-001,Ana Torres,Accesorios,Alfombrilla,1,18000.00,pagado
+2026-10-03,ORD-002,Carlos Ruiz,Periféricos,Teclado mecánico,1,185000.00,completado
+2026-10-04,ORD-003,Laura Díaz,Accesorios,Base portátil,1,72000.00,pendiente
+2026-11-01,ORD-004,Andrés Mora,Periféricos,Audífonos,2,99000.00,entregado
+2026-11-03,ORD-005,María Gómez,Almacenamiento,Memoria USB 64GB,3,28000.00,cancelado
+2026-11-08,ORD-006,Sofía Rojas,Almacenamiento,SSD 1TB,1,315000.00,pagado
+2026-11-10,ORD-007,Diego León,Periféricos,Mouse gamer,1,89000.00,pagado
+2026/11/15,ORD-008,Cliente de prueba,Accesorios,Cable USB,1,12000.00,pagado
