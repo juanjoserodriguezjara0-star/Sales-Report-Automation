@@ -4,6 +4,10 @@
 
 A small Python CLI that turns **CSV files exported from Excel** into validated sales summaries and an HTML report. It does not read native `.xlsx` workbooks.
 
+## Related portfolio project
+
+**[CSV Sales Data Cleanup v4.1.1](https://github.com/juanjoserodriguezjara0-star/CSV-Sales-Data-Cleanup-)** — a conservative Python utility that validates and cleans sales CSV data, preserves source rows, and flags records that need human review. Its automated test suite also passes in GitHub Actions.
+
 ## Features
 
 - Reads UTF-8 BOM and CP1252 CSV files.
